@@ -1,0 +1,17 @@
+# Local configuration
+.env
+.env.*
+!.env.example
+.data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+.vercel/
